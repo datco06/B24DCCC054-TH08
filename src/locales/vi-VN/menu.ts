@@ -8,4 +8,10 @@ export default {
 
 	'menu.DanhMuc': 'Danh mục',
 	'menu.DanhMuc.ChucVu': 'Chức vụ',
+
+	'menu.BlogCaNhan': 'Blog Cá Nhân',
+	'menu.BlogCaNhan.TrangChu': 'Trang chủ',
+	'menu.BlogCaNhan.GioiThieu': 'Giới thiệu',
+	'menu.BlogCaNhan.QuanLyBaiViet': 'Quản lý bài viết',
+	'menu.BlogCaNhan.QuanLyThe': 'Quản lý thẻ',
 };

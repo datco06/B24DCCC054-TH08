@@ -1,0 +1,142 @@
+.trangGioiThieu {
+	padding: 40px 24px;
+	background: #f5f7fa;
+	min-height: 100vh;
+	display: flex;
+	justify-content: center;
+
+	.khungGioiThieu {
+		width: 100%;
+		max-width: 800px;
+		background: #fff;
+		border-radius: 20px;
+		box-shadow: 0 10px 30px rgba(0, 0, 0, 0.05);
+		overflow: hidden;
+
+		.phanHeader {
+			background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+			height: 180px;
+			position: relative;
+		}
+
+		.phanNoiDung {
+			padding: 0 40px 40px;
+			position: relative;
+			display: flex;
+			flex-direction: column;
+			align-items: center;
+			text-align: center;
+
+			.khungAnhDaiDien {
+				margin-top: -80px;
+				margin-bottom: 24px;
+				padding: 6px;
+				background: #fff;
+				border-radius: 50%;
+				display: inline-block;
+				box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+
+				.anhDaiDien {
+					width: 140px;
+					height: 140px;
+					border-radius: 50%;
+					object-fit: cover;
+					display: block;
+				}
+			}
+
+			.tenTacGia {
+				font-size: 28px;
+				font-weight: 800;
+				color: #1a1a2e;
+				margin-bottom: 8px;
+			}
+
+			.chucDanh {
+				font-size: 16px;
+				color: #667eea;
+				font-weight: 600;
+				margin-bottom: 24px;
+			}
+
+			.mangXaHoi {
+				display: flex;
+				gap: 16px;
+				margin-bottom: 40px;
+
+				.iconMangXaHoi {
+					width: 40px;
+					height: 40px;
+					border-radius: 50%;
+					background: #f3f4f6;
+					display: flex;
+					align-items: center;
+					justify-content: center;
+					color: #4b5563;
+					font-size: 18px;
+					cursor: pointer;
+					transition: all 0.3s ease;
+
+					&:hover {
+						background: #667eea;
+						color: #fff;
+						transform: translateY(-3px);
+						box-shadow: 0 4px 12px rgba(102, 126, 234, 0.3);
+					}
+				}
+			}
+
+			.mucThongTin {
+				width: 100%;
+				text-align: left;
+				margin-bottom: 32px;
+
+				.tieuDeMuc {
+					font-size: 20px;
+					font-weight: 700;
+					color: #1a1a2e;
+					margin-bottom: 16px;
+					display: flex;
+					align-items: center;
+					gap: 8px;
+
+					&::before {
+						content: '';
+						display: block;
+						width: 4px;
+						height: 20px;
+						background: #667eea;
+						border-radius: 2px;
+					}
+				}
+
+				.tieuSu {
+					font-size: 15px;
+					line-height: 1.8;
+					color: #4b5563;
+				}
+
+				.danhSachKyNang {
+					display: flex;
+					flex-wrap: wrap;
+					gap: 12px;
+
+					.kyNangItem {
+						background: #f0f1ff;
+						color: #667eea;
+						padding: 8px 16px;
+						border-radius: 8px;
+						font-weight: 600;
+						font-size: 14px;
+						transition: all 0.2s;
+
+						&:hover {
+							background: #667eea;
+							color: #fff;
+						}
+					}
+				}
+			}
+		}
+	}
+}

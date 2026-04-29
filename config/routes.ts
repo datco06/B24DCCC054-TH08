@@ -1,4 +1,4 @@
-﻿export default [
+export default [
 	{
 		path: '/user',
 		layout: false,
@@ -35,6 +35,45 @@
 		name: 'RandomUser',
 		component: './RandomUser',
 		icon: 'ArrowsAltOutlined',
+	},
+
+	// BLOG CÁ NHÂN
+	{
+		name: 'BlogCaNhan',
+		path: '/blog-ca-nhan',
+		icon: 'ReadOutlined',
+		routes: [
+			{
+				name: 'TrangChu',
+				path: '/blog-ca-nhan/trang-chu',
+				component: './BlogCaNhan/TrangChu',
+				icon: 'HomeOutlined',
+			},
+			{
+				name: 'ChiTietBaiViet',
+				path: '/blog-ca-nhan/chi-tiet-bai-viet/:id',
+				component: './BlogCaNhan/Chitietbaiviet',
+				hideInMenu: true,
+			},
+			{
+				name: 'GioiThieu',
+				path: '/blog-ca-nhan/gioi-thieu',
+				component: './BlogCaNhan/Tranggioithieu',
+				icon: 'UserOutlined',
+			},
+			{
+				name: 'QuanLyBaiViet',
+				path: '/blog-ca-nhan/quan-ly-bai-viet',
+				component: './BlogCaNhan/Quanlybaiviet',
+				icon: 'FileTextOutlined',
+			},
+			{
+				name: 'QuanLyThe',
+				path: '/blog-ca-nhan/quan-ly-the',
+				component: './BlogCaNhan/Quanlythe',
+				icon: 'TagsOutlined',
+			},
+		],
 	},
 
 	// DANH MUC HE THONG
